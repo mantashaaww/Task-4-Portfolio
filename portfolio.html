@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #fff;
+}
+
+header {
+    background: linear-gradient(90deg, #1e293b, #111827);
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #a1a1aa;
+}
+
+header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #22c55e;
+    margin-top: 20px;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #22c55e;
+    margin-bottom: 15px;
+}
+
+.skill-list, .project-list, .experience-list {
+    list-style: none;
+    padding: 0;
+}
+
+.skill-list li, .project-list li, .experience-list li {
+    background: #1e293b;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+    color: #a1a1aa;
+    margin-top: 20px;
+}
+
+/* Optional: simple animation for stars background */
+.stars {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    width: 2px;
+    height: 2px;
+    border-radius: 50%;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.2; }
+    to { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+
+<header>
+    <h1>Mantasha Qureshi</h1>
+    <p>Web Developer | Frontend Enthusiast | Tech Lover</p>
+    <img src="https://via.placeholder.com/120" alt="Profile Photo">
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am a passionate web developer with experience in building responsive websites, web applications, and interactive UI. I love learning new technologies and applying them to real-world projects.</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul class="skill-list">
+        <li>HTML, CSS, JavaScript</li>
+        <li>React.js</li>
+        <li>Node.js & Express</li>
+        <li>Git & GitHub</li>
+        <li>Responsive Design</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <ul class="project-list">
+        <li>Responsive Landing Page</li>
+        <li>Stopwatch Web App</li>
+        <li>Tic-Tac-Toe Game</li>
+        <li>Portfolio Website</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Experience</h2>
+    <ul class="experience-list">
+        <li>Web Development Intern at Prodigy Infotech</li>
+        <li>Freelance Frontend Developer</li>
+    </ul>
+</section>
+
+<footer>
+    &copy; 2025 Mantasha Qureshi | <a href="#" style="color:#22c55e;">Contact Me</a>
+</footer>
+
+<script>
+// Create simple stars effect in background
+const starsContainer = document.getElementById('stars');
+for(let i=0; i<100; i++){
+    const star = document.createElement('div');
+    star.classList.add('star');
+    star.style.top = Math.random()*100 + '%';
+    star.style.left = Math.random()*100 + '%';
+    star.style.width = star.style.height = Math.random()*3 + 1 + 'px';
+    star.style.animationDuration = 1 + Math.random()*2 + 's';
+    starsContainer.appendChild(star);
+}
+</script>
+
+</body>
+</html>
